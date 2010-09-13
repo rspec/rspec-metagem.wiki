@@ -1,0 +1,1 @@
+See "http://wiki.github.com/rspec/rspec-rails/":http://wiki.github.com/rspec/rspec-rails/
