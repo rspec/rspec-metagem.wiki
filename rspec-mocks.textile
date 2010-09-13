@@ -1,1 +1,15 @@
-Coming soon ...
+rspec-mocks provides a framework for <i>stubbing methods</i> and setting <i>message expectations</i> (mocking).
+
+h3. A bit of terminology
+
+A <b>Test Double</b> is an object that stands in for another object in a test.
+
+A <b>Mock Object</b> is generally understood to be a Test Double on which you can set self-verifying expectations.
+
+A <b>Stub</b> is generally understood to be a Test Double on which you can define known values to return in response to a message (or method call, if you prefer).
+
+A <b>Test Specific Subclass</b> is generally understood to be a subclass of the real class that you are testing, instrumented with stub and mock object behaviour. In Ruby we can add that instrumentation via mixins (sometimes called <i>partial mocking</i> or <i>partial stubbing</i> rather than subclasses, so we get the <i>feel</i> of working with a real object, even though it doesn't really have the same ancestor stack as the real object.
+
+<b>This can all be very confusing</b> because in conversation we tend to talk about <i>stubbing a method</i> or <i>mocking a method</i>, and we might stub one method and mock another on the same object. So is that object a mock or a stub?
+
+The answer is ... it doesn't matter! Whether it's a Test Double or a real object, we get the same result by mixing in modules that provide method-level stubbing and mocking services. The important thing to remember is that when we <i>set a message expectation</i> (i.e. mock a method), the example will fail if that message is not received by the end of the example, but when we <i>stub a method</i>, you'll get no feedback as to whether that method is called or not.
