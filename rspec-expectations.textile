@@ -1,4 +1,4 @@
-rspec-expectations adds <code>should</code> and <code>should_not</code> to every object, and provides matchers so you can say things like:
+"rspec-expectations":http://github.com/rspec/rspec-expectations adds <code>should</code> and <code>should_not</code> to every object, and provides matchers so you can say things like:
 
 <pre><code>result.should be < 3
 </code></pre>
