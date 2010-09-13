@@ -14,6 +14,12 @@ rspec (depends on the other three gems)
 [[rspec-expectations]]
 [[rspec-mocks]]
 
+It also installs a new <code>rspec</code> command (which will replace the <code>spec</code> command from rspec-1), an updated <code>spec</code> command that tries to help rspec-1 and rspec-2 play nice together. As of now there is no <code>autospec</code> command for rspec-2, and there is no plan to add one. Instead, we'll offer a means of generating the necessary configuration code for <code>autotest</code> to work with rspec (more on that as details emerge).
+
+<b>NOTE</b> that you will need to run the autospec command as follows if you've got both rspec-1.3.0 and rspec-2.x installed on your system:
+
+<pre><code>autospec _1.3.0_</code></pre>
+
 h3. spec/spec_helper.rb
 
 <pre><code>require 'rspec'
