@@ -57,7 +57,7 @@ If you are using rails also install the autotest rails integration gem
 
 h3. Rspec 2 configuration
 
-You will likely want to setup a default rspec execution profile in <code>/.rspec</code> and/or a system wide configuration in <code>~/.spec</code>. Here is an example to configure *RSpec 2* to format spec results nested and with color (red/green).
+You will likely want to setup a default rspec execution profile in <code>/.rspec</code> and/or a system wide configuration in <code>~/.rspec</code>. Here is an example to configure *RSpec 2* to format spec results nested and with color (red/green).
 
 +Note: This configuration takes effect any time you run rspec, whether explicit or implicit using autotest.+
 
