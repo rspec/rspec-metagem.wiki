@@ -7,6 +7,13 @@ h3. install
 <pre><code>gem install rspec --pre
 </code></pre>
 
+This will install four gems:
+
+rspec (depends on the other three gems)
+[[rspec-core]]
+[[rspec-expectations]]
+[[rspec-mocks]]
+
 h3. spec/spec_helper.rb
 
 <pre><code>require 'rspec'
