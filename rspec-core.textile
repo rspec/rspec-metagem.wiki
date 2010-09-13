@@ -1,1 +1,3 @@
-rspec-core provides the Rspec runner, example group and example classes, and the rspec command
+"rspec-core":http://github.com/rspec/rspec-core provides the Rspec runner, example group and example classes, and the rspec command.
+
+See the "rspec-core README":http://github.com/rspec/rspec-core for more information.
