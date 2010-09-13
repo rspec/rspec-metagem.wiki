@@ -1,0 +1,1 @@
+Interested in contributing to any of the rspec libraries? See "http://github.com/rspec/rspec-dev":http://github.com/rspec/rspec-dev for more information.
