@@ -16,9 +16,9 @@ style: Rspec2
 
 h3. Advanced autotest configuration
 
-You can add an <code>/.autotest</code> file in the root of your project to define hooks used by *autotest* in your project. This lets you set up exceptions (files to ignore) and mappings (which files to specifically monitor for changes). 
+You can add an <code>./.autotest</code> file in the root of your project to define hooks used by *autotest* in your project. This lets you set up exceptions (files to ignore) and mappings (which files to specifically monitor for changes). 
 
-<pre><code># /.autotest
+<pre><code># ./.autotest
 Autotest.add_hook(:initialize) {|at|
   at.add_exception %r{^\.git}  # ignore Version Control System
   at.add_exception %r{^./tmp}  # ignore temp files, lest autotest will run again, and again...
