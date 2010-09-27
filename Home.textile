@@ -21,8 +21,6 @@ See [[autotest]] for info about using autotest with rspec-2.
 h3. spec/spec_helper.rb
 
 <pre><code>require 'rspec'
-# optionally add autorun support
-require 'rspec/autorun'
 
 Rspec.configure do |c|
   c.mock_with :rspec
