@@ -1,10 +1,10 @@
 h1. Rspec 2
 
-Rspec 2 is now in beta. Here are a couple of hints to get started. Feel free to beef this up or add to this wiki.
+Feel free to beef this up or add to this wiki.
 
 h3. install
 
-<pre><code>gem install rspec --pre
+<pre><code>gem install rspec --version "~> 2.0.0"
 </code></pre>
 
 This will install four gems:
