@@ -1,5 +1,9 @@
 Here's how to use autotest with rspec-2 (as of 2.0.0.beta.4):
 
+Install the _autotest_ gem
+
+Put your spec files under a  _spec_ directory, and if not using Rails put your implementation files under a  _lib_ directory
+
 Add an <code>autotest</code> directory to the root of  your project, and add a <code>discover.rb</code> file in that directory with:
 
 <pre><code>#./autotest/discover.rb
