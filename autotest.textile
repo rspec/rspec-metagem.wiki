@@ -4,9 +4,10 @@ Put your spec files under a _spec_ directory, and if not using Rails put your im
 
 h2. rspec-2.3 or greater
 
-    gem install rspec "~> 2.3.0"
-    gem install ZenTest "~> 4.4.2"
-    gem install autotest-rails # if you're using rails
+<pre><code>gem install rspec "~> 2.3.0"
+gem install ZenTest "~> 4.4.2"
+gem install autotest-rails # if you're using rails
+</code></pre>
 
 Make sure you have a `.rspec` file in the project root. That tells RSpec to tell Autotest to load RSpec's autotest extension.
 
