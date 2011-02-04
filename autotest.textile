@@ -9,7 +9,7 @@ gem install ZenTest "~> 4.4.2"
 gem install autotest-rails # if you're using rails
 </code></pre>
 
-Make sure you have a `.rspec` file in the project root. That tells RSpec to tell Autotest to load RSpec's autotest extension.
+Make sure you have a <code>.rspec</code> file in the project root. That tells RSpec to tell Autotest to load RSpec's autotest extension.
 
 h2. rspec-2.0 - 2.2
 
