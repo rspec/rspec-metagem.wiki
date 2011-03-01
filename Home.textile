@@ -1,6 +1,6 @@
-h1. Rspec 2
+You are reading a wiki that is maintained by anybody with access to github, and is therefore subject to outdated and incorrect information. Please do feel free to read and contribute, but bear in mind that this does not represent official documentation.
 
-Feel free to beef this up or add to this wiki.
+The official documentation can be found at "http://relishapp.com/rspec":http://relishapp.com/rspec
 
 h3. install
 
