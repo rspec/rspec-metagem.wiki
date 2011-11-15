@@ -2,14 +2,14 @@ You are reading a wiki that is maintained by anybody with access to github, and 
 
 The official documentation can be found at "http://relishapp.com/rspec":http://relishapp.com/rspec
 
-h3. install
+h2. Install
 
 <pre><code>gem install rspec --version "~> 2.0.0"
 </code></pre>
 
 This will install four gems:
 
-rspec (depends on the other three gems)
+bq. rspec
 [[rspec-core]]
 [[rspec-expectations]]
 [[rspec-mocks]]
@@ -18,7 +18,7 @@ It also installs a new <code>rspec</code> command (which will replace the <code>
 
 See [[autotest]] for info about using autotest with rspec-2.
 
-h3. spec/spec_helper.rb
+h2. spec/spec_helper.rb
 
 <pre><code>require 'rspec'
 
