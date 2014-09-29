@@ -14,9 +14,7 @@ bq. rspec
 [[rspec-expectations]]
 [[rspec-mocks]]
 
-It also installs a new <code>rspec</code> command (which will replace the <code>spec</code> command from rspec-1), and an updated <code>spec</code> command that tries to help rspec-1 and rspec-2 play nice together.
-
-See [[autotest]] for info about using autotest with rspec-2.
+It also installs a <code>rspec</code> command for running your tests.
 
 h2. spec/spec_helper.rb
 
