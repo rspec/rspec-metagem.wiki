@@ -28,7 +28,7 @@ It also includes a `rspec` command for running your tests.
 [diff-lcs]: https://github.com/halostatue/diff-lcs
 
 
-## Configure RSpec.
+## Configure RSpec
 
 ```
 $ rspec --init
@@ -36,7 +36,7 @@ $ rspec --init
   create   spec/spec_helper.rb
 ```
 
-### .rspec
+### `.rspec`
 
 ```
 --color
@@ -45,6 +45,8 @@ $ rspec --init
 
 - `--color`: Enable color in the test output
 - `--require spec_helper`: Require `spec_helper` automatically in your `*_spec.rb`
+
+For more available options, please type `$ rspec -h` to see.
 
 ### spec/spec_helper.rb
 
