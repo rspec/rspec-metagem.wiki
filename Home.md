@@ -6,7 +6,7 @@ The official documentation can be found at <http://rspec.info/documentation>.
 ## Install
 
 ```
-gem install rspec --version "~> 3.2.0"
+gem install rspec --version "~> 3.2.2"
 ```
 
 This will install 6 gems:
