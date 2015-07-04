@@ -1,4 +1,4 @@
-Sometimes the RSpec output shows [ANSI escape codes](https://en.wikipedia.org/wiki/ANSI_escape_code) instead of correctly colored output.  You might see something that looks like this:
+On Windows, sometimes the RSpec output shows [ANSI escape codes](https://en.wikipedia.org/wiki/ANSI_escape_code) instead of correctly colored output.  You might see something that looks like this:
 ```
 [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m
 ```
