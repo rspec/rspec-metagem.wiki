@@ -1,1 +1,1 @@
-See "http://wiki.github.com/rspec/rspec-expectations/":http://wiki.github.com/rspec/rspec-expectations/
+See "http://github.com/rspec/rspec-expectations/":http://github.com/rspec/rspec-expectations/
