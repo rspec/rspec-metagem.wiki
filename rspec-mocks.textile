@@ -1,1 +1,1 @@
-See "http://wiki.github.com/rspec/rspec-mocks/":http://wiki.github.com/rspec/rspec-mocks/
+See "http://github.com/rspec/rspec-mocks/":http://github.com/rspec/rspec-mocks/
